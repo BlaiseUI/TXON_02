@@ -26,3 +26,10 @@ The style guide was developed to establish a consistent visual language and prov
 ## Project Category
 
 UI/UX Design | Visual Design | Style Guide
+
+---
+
+## Design System Preview
+
+![Olive and Honey Style Guide](<Olive and Honey- Style guide.png>)
+
